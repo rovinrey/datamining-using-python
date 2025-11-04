@@ -1,0 +1,12 @@
+import pandas as pd
+
+df = pd.read_csv('task2.txt', header=None)
+
+num = int(df.iloc[0, 0])
+
+if num >= 50:
+    print("Number must be below 50")
+else:
+    for i in range(num):
+        count = '-' if i != num - 1 else '\n'
+        print(i, end=count)
